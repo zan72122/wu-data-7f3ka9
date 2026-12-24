@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-24T17:40:12+09:00",
+  "generatedAt": "2026-12-24T18:40:05+09:00",
   "providers": {
     "claude": {
-      "usedPercent": 63.0,
+      "usedPercent": 64.0,
       "resetsAt": "2026-12-30T22:00:00+09:00",
-      "fetchedAt": "2026-12-24T17:39:42+09:00",
+      "fetchedAt": "2026-12-24T18:39:46+09:00",
       "error": null
     },
     "codex": {
       "usedPercent": 33.0,
       "resetsAt": "2026-12-27T08:15:45+09:00",
-      "fetchedAt": "2026-12-24T17:39:50+09:00",
+      "fetchedAt": "2026-12-24T18:39:54+09:00",
       "error": null
     },
     "gemini": {
       "usedPercent": 0,
       "resetsAt": "2026-12-31T12:05:53+09:00",
-      "fetchedAt": "2026-12-24T17:39:57+09:00",
+      "fetchedAt": "2026-12-24T18:40:01+09:00",
       "error": null
     },
     "geminiWeb": {
       "usedPercent": 38.0,
       "resetsAt": "2026-12-25T04:27:00+09:00",
-      "fetchedAt": "2026-12-24T15:40:21+09:00",
+      "fetchedAt": "2026-12-24T16:40:09+09:00",
       "error": null
     }
   }
