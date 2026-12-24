@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-25T04:40:01+09:00",
+  "generatedAt": "2026-12-25T05:40:03+09:00",
   "providers": {
     "claude": {
-      "usedPercent": 77.0,
+      "usedPercent": 83.0,
       "resetsAt": "2026-12-30T22:00:00+09:00",
-      "fetchedAt": "2026-12-25T04:39:42+09:00",
+      "fetchedAt": "2026-12-25T05:39:42+09:00",
       "error": null
     },
     "codex": {
       "usedPercent": 35.0,
       "resetsAt": "2026-12-27T08:15:45+09:00",
-      "fetchedAt": "2026-12-25T04:39:50+09:00",
+      "fetchedAt": "2026-12-25T05:39:50+09:00",
       "error": null
     },
     "gemini": {
       "usedPercent": 0.004136562347412109,
       "resetsAt": "2026-12-31T12:05:53+09:00",
-      "fetchedAt": "2026-12-25T04:39:57+09:00",
+      "fetchedAt": "2026-12-25T05:39:58+09:00",
       "error": null
     },
     "geminiWeb": {
       "usedPercent": null,
       "resetsAt": null,
-      "fetchedAt": "2026-12-25T04:39:57+09:00",
+      "fetchedAt": "2026-12-25T05:39:58+09:00",
       "error": "Gemini Web の状態ファイルがありません"
     }
   }
