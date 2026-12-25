@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:40:25+09:00",
+  "generatedAt": "2026-12-25T19:41:05+09:00",
   "providers": {
     "claude": {
       "usedPercent": 5.0,
@@ -22,7 +22,7 @@
     "geminiWeb": {
       "usedPercent": 2.0,
       "resetsAt": "2027-01-01T04:27:00+09:00",
-      "fetchedAt": "2026-12-25T18:39:56+09:00",
+      "fetchedAt": "2026-12-25T19:40:46+09:00",
       "error": null
     }
   }
