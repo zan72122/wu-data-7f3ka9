@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T04:58:23+09:00",
+  "generatedAt": "2026-12-31T05:59:41+09:00",
   "providers": {
     "claude": {
       "usedPercent": null,
       "resetsAt": null,
-      "fetchedAt": "2026-12-31T04:58:04+09:00",
-      "error": "リセット日時を読めませんでした"
+      "fetchedAt": "2026-12-31T05:58:28+09:00",
+      "error": "Command '['/home/hatch/.local/bin/claude', '--safe-mode', '--strict-mcp-config', '--settings', '{\"remoteControlAtStartup\":false}', '/usage']' timed out after 30 seconds"
     },
     "codex": {
       "usedPercent": 9.0,
@@ -22,7 +22,7 @@
     "geminiWeb": {
       "usedPercent": 19.0,
       "resetsAt": "2027-01-01T04:27:00+09:00",
-      "fetchedAt": "2026-12-31T04:39:57+09:00",
+      "fetchedAt": "2026-12-31T05:41:45+09:00",
       "error": null
     }
   }
