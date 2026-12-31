@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2027-01-01T00:58:22+09:00",
+  "generatedAt": "2027-01-01T01:58:53+09:00",
   "providers": {
     "claude": {
       "usedPercent": null,
       "resetsAt": null,
-      "fetchedAt": "2027-01-01T00:58:06+09:00",
+      "fetchedAt": "2027-01-01T01:58:13+09:00",
       "error": "リセット日時を読めませんでした"
     },
     "codex": {
       "usedPercent": 17.0,
       "resetsAt": "2027-01-06T11:45:24+09:00",
-      "fetchedAt": "2027-01-01T00:58:12+09:00",
+      "fetchedAt": "2027-01-01T01:58:30+09:00",
       "error": null
     },
     "gemini": {
       "usedPercent": 0,
       "resetsAt": "2027-01-07T12:05:53+09:00",
-      "fetchedAt": "2027-01-01T00:58:19+09:00",
+      "fetchedAt": "2027-01-01T01:58:46+09:00",
       "error": null
     },
     "geminiWeb": {
       "usedPercent": 27.0,
       "resetsAt": "2027-01-01T04:27:00+09:00",
-      "fetchedAt": "2027-01-01T00:40:06+09:00",
+      "fetchedAt": "2027-01-01T01:39:54+09:00",
       "error": null
     }
   }
